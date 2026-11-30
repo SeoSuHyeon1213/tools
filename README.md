@@ -3,7 +3,14 @@
 Tools for programming with AI.
 AI와 함께 프로그래밍할 때 쓰는 지침 파일 모음입니다.
 
-## How to use / 사용법
+## Choose a workflow / 작업 방식 선택
+
+- One AI agent handles the work end to end. See the [single-agent guidelines](single-agent/README.md).<br>
+  한 AI가 작업을 처음부터 끝까지 맡는다면 [단일 에이전트 지침](single-agent/README.md)을 사용하세요.
+- Claude handles development and ChatGPT handles artwork. Follow the orchestration setup below.<br>
+  Claude가 개발을 맡고 ChatGPT가 그림을 맡는다면 아래 오케스트레이션 설정을 사용하세요.
+
+## Orchestration setup / 오케스트레이션 설정
 
 Each file comes in Korean (`.kr`) and English (`.en`). Pick one and remove the language tag from the name.
 각 파일은 한국어(`.kr`)와 영어(`.en`) 버전이 있습니다. 하나를 골라 이름에서 언어 표시를 지우세요.
