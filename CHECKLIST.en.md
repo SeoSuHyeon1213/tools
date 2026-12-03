@@ -47,6 +47,17 @@ Use when work is assigned to Orca workers.
 - Artwork job ID, 2D or 3D, Tripo original and GPT-refined paths, and handoff record, when applicable.
 - User decision or approval, when applicable.
 
+## 2-2. Automation Work
+
+Use when following the `AUTOMATION.md` workflow.
+
+- Job number, work log location.
+- [ ] Collected per-area plans and reconciled interface mismatches. Remaining disagreements were raised as open questions.
+- [ ] Got and recorded user approval of scope, task order, and external API cost at the plan gate.
+- [ ] Every task report includes changed files, commands run and results, and done evidence.
+- [ ] A test worker separate from implementation verified the work with the approved criteria.
+- [ ] Merged and pushed only after user approval at the merge gate.
+
 ## 3. Verification
 - [ ] Confirmed that the changed behavior meets the completion criteria.
 - [ ] Checked affected existing behavior within the necessary scope.

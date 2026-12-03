@@ -21,6 +21,7 @@ CLAUDE.kr.md     →  CLAUDE.md
 AGENTS.kr.md     →  AGENTS.md
 CHECKLIST.kr.md  →  CHECKLIST.md
 SKILL.kr.md      →  SKILL.md
+AUTOMATION.kr.md →  AUTOMATION.md
 ```
 
 Place the files in the root of each project, not in a drive root containing several projects.
@@ -43,6 +44,10 @@ GPT 세션에서 `ORCA skills get orchestration`으로 설치된 가이드를 �
 - **Role:** Tracks each task’s scope, Orca IDs, implementation evidence, GPT verification, and remaining work.
 - **역할:** 작업 범위, Orca ID, 구현 근거, GPT 검증 결과와 남은 일을 기록합니다.
 
+### AUTOMATION.md
+- **Role:** Defines the multi-worker automation workflow for art pipeline, development, and testing: planning discussion, reconciliation, checklist and task dependencies, plan gate, execution, separate test verification, and merge gate. Includes plan and task spec templates.
+- **역할:** 아트 파이프라인·개발·테스트 워커가 함께 진행하는 자동화 절차를 정합니다. 계획 상의, 조율, 체크리스트와 작업 의존 관계, 계획 게이트, 실행, 분리된 테스트 검증, 병합 게이트와 계획안·지시서 양식을 담습니다.
+
 ### SKILL.md
 - **Role:** Guides when to read the project instructions, start or resume orchestration, and update the checklist.
 - **역할:** 프로젝트 지침을 읽고 오케스트레이션을 시작·재개하며 체크리스트를 갱신하는 시점을 안내합니다.
@@ -54,6 +59,7 @@ GPT 세션에서 `ORCA skills get orchestration`으로 설치된 가이드를 �
 | `CLAUDE.md` / `AGENTS.md` | Lasting rules | 오래 유지할 규칙 |
 | `CHECKLIST.md` | Current task status | 현재 작업 상태 |
 | `SKILL.md` | When to read and update the others | 다른 파일을 언제 읽고 갱신할지 |
+| `AUTOMATION.md` | Multi-worker automation stages and gates | 여러 워커 자동화의 단계와 게이트 |
 
 ## Notes / 참고
 

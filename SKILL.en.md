@@ -81,6 +81,8 @@ Use the orchestration section of `AGENTS.md`, the detailed workflow in `CLAUDE.m
 
 For artwork (GPT 2D art, Tripo-generated 3D refined by GPT), include its job ID and review record. Production release requires direct user approval.
 
+For work where several area workers plan together from the design documents and then execute, follow the stages and gates in `AUTOMATION.md`.
+
 ## Document Maintenance Principles
 - Keep lasting rules in AGENTS.md and current task status in the checklist.
 - Preserve existing content and update only what is needed.
