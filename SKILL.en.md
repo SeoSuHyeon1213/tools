@@ -79,7 +79,7 @@ Use the orchestration section of `AGENTS.md`, the detailed workflow in `CLAUDE.m
 3. GPT compares the implementation with the acceptance criteria and reviews affected behavior. Use Orca to return specific fixes to Claude and verify the revised result before closing the checklist.
 4. On resumption, reconcile the recorded IDs, Orca notifications, and worktree. Follow the installed recovery guidance on failures to avoid duplicate assignments.
 
-When the project uses an artwork handoff, include its job ID and review record. Production release requires direct user approval.
+For artwork (GPT 2D art, Tripo-generated 3D refined by GPT), include its job ID and review record. Production release requires direct user approval.
 
 ## Document Maintenance Principles
 - Keep lasting rules in AGENTS.md and current task status in the checklist.

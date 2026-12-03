@@ -8,8 +8,8 @@ AI와 함께 프로그래밍할 때 쓰는 지침 파일 모음입니다.
 - One AI agent handles the work end to end. See the [single-agent guidelines](single-agent/README.md).<br>
   한 AI가 작업을 처음부터 끝까지 맡는다면 [단일 에이전트 지침](single-agent/README.md)을 사용하세요.
 
-- GPT (Codex) coordinates and reviews. Claude writes code in a separate Orca worker session. Add support workers when needed.<br>
-  GPT(Codex)가 지휘·검수하고 Claude가 별도 Orca 워커 세션에서 코딩합니다. 필요한 경우 보조 워커를 배정합니다.
+- GPT (Codex) coordinates, reviews, draws 2D art, and refines 3D models generated mainly by Tripo. Claude writes code and integrates assets in a separate Orca worker session. Add support workers when needed.<br>
+  GPT(Codex)가 지휘·검수와 2D 그림을 맡고, Tripo가 주로 생성한 3D 모델을 다듬습니다. Claude는 별도 Orca 워커 세션에서 코딩과 에셋 반영을 맡습니다. 필요한 경우 보조 워커를 배정합니다.
 
 ## Orchestration setup / 오케스트레이션 설정
 
@@ -32,8 +32,8 @@ GPT 세션에서 `ORCA skills get orchestration`으로 설치된 가이드를 �
 ## Files / 파일
 
 ### CLAUDE.md
-- **Role:** Defines responsibilities, Orca assignment and reporting, GPT review and rework, and optional artwork handoff.
-- **역할:** 역할 분담, Orca 배정과 보고, GPT 검수와 재작업, 선택 사항인 아트 인계 절차를 정합니다.
+- **Role:** Defines responsibilities, Orca assignment and reporting, GPT review and rework, and the 2D/3D artwork pipeline (GPT art, Tripo 3D, `art-handoff/` folder).
+- **역할:** 역할 분담, Orca 배정과 보고, GPT 검수와 재작업, 2D·3D 아트 작업 절차(GPT 그림, Tripo 3D, `art-handoff/` 폴더)를 정합니다.
 
 ### AGENTS.md
 - **Role:** Sets common project rules for all agents and summarizes the GPT coordinator and Claude worker roles.

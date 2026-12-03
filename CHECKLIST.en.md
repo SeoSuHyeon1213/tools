@@ -44,7 +44,7 @@ Use when work is assigned to Orca workers.
 - [ ] Claude reported changed paths, verification results, and unresolved gaps through `worker_done`.
 - [ ] GPT reviewed the actual diff and behavior, sent any rework through Orca, and verified the revised result.
 - [ ] GPT recorded its acceptance decision, supporting evidence, and remaining limitations.
-- Artwork job ID and handoff record, when applicable.
+- Artwork job ID, 2D or 3D, Tripo original and GPT-refined paths, and handoff record, when applicable.
 - User decision or approval, when applicable.
 
 ## 3. Verification
