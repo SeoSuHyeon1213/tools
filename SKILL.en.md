@@ -70,7 +70,6 @@ Describe the outcome requested by the user and the scope of work.
 
 Make items specific to the actual task. Check an item only after the work and necessary verification are complete. Record failed, blocked, or unexecuted items with their reasons; do not mark them complete.
 
-
 ## During Orca Orchestration
 
 Use the orchestration section of `AGENTS.md`, the detailed workflow in `CLAUDE.md`, and the guide returned by `ORCA skills get orchestration`.

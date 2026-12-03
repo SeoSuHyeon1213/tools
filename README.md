@@ -31,7 +31,6 @@ GPT 세션에서 `ORCA skills get orchestration`으로 설치된 가이드를 �
 
 ## Files / 파일
 
-
 ### CLAUDE.md
 - **Role:** Defines responsibilities, Orca assignment and reporting, GPT review and rework, and optional artwork handoff.
 - **역할:** 역할 분담, Orca 배정과 보고, GPT 검수와 재작업, 선택 사항인 아트 인계 절차를 정합니다.

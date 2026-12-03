@@ -72,7 +72,6 @@ This document is a general-purpose example. Add project information and confirme
 - If documentation differs from the implementation, inspect the evidence. Do not arbitrarily change a rule whose intended meaning is unclear.
 - If essential information or permission is missing, complete work that can proceed and clearly explain the blocker and required input.
 
-
 ## Orca Orchestration
 
 - GPT (Codex) coordinates work, defines acceptance criteria, assigns tasks, independently reviews changes, and reports the final result. Claude implements code and runs project checks in a separate Orca worker session.

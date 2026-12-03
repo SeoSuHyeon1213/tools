@@ -33,7 +33,6 @@ This is a general-purpose example. At the start of a task, define the goal and c
 - [ ] Action item 2:
 - [ ] Action item 3:
 
-
 ## 2-1. Orca Orchestration
 
 Use when work is assigned to Orca workers.
