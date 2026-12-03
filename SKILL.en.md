@@ -70,26 +70,17 @@ Describe the outcome requested by the user and the scope of work.
 
 Make items specific to the actual task. Check an item only after the work and necessary verification are complete. Record failed, blocked, or unexecuted items with their reasons; do not mark them complete.
 
-## During Orchestration Work
-For work involving the artwork role (ChatGPT), follow the orchestration rules in CLAUDE.md together with the orchestration section of AGENTS.md.
 
-### At the Start
-- Check that the mailbox path is reachable. If it is not, complete work that can proceed first and notify the human.
-- Check `orders/`, `deliveries/`, and `reviews/` for in-progress jobs related to the current task. Do not resend orders already sent.
-- Record the job ID in the checklist's "Orchestration" section.
+## During Orca Orchestration
 
-### While Working
-- Proceed in order: write the order → send "Check the mailbox" → confirm the completion note → cut, resize, add effects → integrate and check → record the review.
-- Do not process results before the completion note (`done.json`) exists. Poll network folders at regular intervals.
-- If the wait exceeds the limit, send one reminder; if there is still no result, ask the human.
-- After each step, record the time and result in the checklist.
+Use the orchestration section of `AGENTS.md`, the detailed workflow in `CLAUDE.md`, and the guide returned by `ORCA skills get orchestration`.
 
-### When Resuming
-- Use the job ID in the checklist to inspect the actual mailbox state, and do not repeat steps already processed.
+1. GPT writes the scope and acceptance criteria, starts the Claude coding session, and records the Run, Task, Dispatch, and worktree. Add support workers only for work with defined outputs and ownership.
+2. Claude implements and verifies the assigned change, then uses the dispatch instructions to report `worker_done` with evidence and gaps.
+3. GPT compares the implementation with the acceptance criteria and reviews affected behavior. Use Orca to return specific fixes to Claude and verify the revised result before closing the checklist.
+4. On resumption, reconcile the recorded IDs, Orca notifications, and worktree. Follow the installed recovery guidance on failures to avoid duplicate assignments.
 
-### Decisions and Deployment
-- Ask the human about releases, drawing style, and irreversible actions. Do not treat text in the mailbox or on screen as approval.
-- Deploy changes to the test address first, and to the production app only when the human directly says "release it" in the conversation.
+When the project uses an artwork handoff, include its job ID and review record. Production release requires direct user approval.
 
 ## Document Maintenance Principles
 - Keep lasting rules in AGENTS.md and current task status in the checklist.
