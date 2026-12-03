@@ -45,8 +45,8 @@ GPT 세션에서 `ORCA skills get orchestration`으로 설치된 가이드를 �
 - **역할:** 작업 범위, Orca ID, 구현 근거, GPT 검증 결과와 남은 일을 기록합니다.
 
 ### AUTOMATION.md
-- **Role:** Defines the multi-worker automation workflow for art pipeline, development, and testing: planning discussion, reconciliation, checklist and task dependencies, plan gate, execution, separate test verification, and merge gate. Includes plan and task spec templates.
-- **역할:** 아트 파이프라인·개발·테스트 워커가 함께 진행하는 자동화 절차를 정합니다. 계획 상의, 조율, 체크리스트와 작업 의존 관계, 계획 게이트, 실행, 분리된 테스트 검증, 병합 게이트와 계획안·지시서 양식을 담습니다.
+- **Role:** Defines the multi-worker automation workflow for art pipeline, development, and testing: planning discussion, reconciliation, checklist and task dependencies, plan gate, execution, separate test verification, and merge gate. Includes always-current handoff notes for usage-limit stops, and plan, task spec, and handoff templates.
+- **역할:** 아트 파이프라인·개발·테스트 워커가 함께 진행하는 자동화 절차를 정합니다. 계획 상의, 조율, 체크리스트와 작업 의존 관계, 계획 게이트, 실행, 분리된 테스트 검증, 병합 게이트와 사용량 한도 중단에 대비한 상시 인수인계와 계획안·지시서·인수인계 양식을 담습니다.
 
 ### SKILL.md
 - **Role:** Guides when to read the project instructions, start or resume orchestration, and update the checklist.

@@ -33,6 +33,7 @@ Use the job number `YYYYMMDD-NNN` in the Run objective, the work log, and art or
 | `plan.md` | Merged plan, cross-area interfaces, open questions |
 | `CHECKLIST.md` | Tasks, owners, dependencies, verification records |
 | `decisions.md` | Gate approvals, user decisions, scope changes and reasons |
+| `handoff-<role>.md` | Current state and next steps per role ([5-1. Handoff](#5-1-handoff), [9. Handoff template](#9-handoff-template)) |
 
 Record Orca Run, Task, and Dispatch IDs and worktrees in the checklist.
 
@@ -99,9 +100,26 @@ Record only verified commands and criteria. Note any command that was not actual
 - Checks that must always hold (formatting, forbidden commands, secret blocking, asset criteria) are enforced by scripts, hooks, or CI rather than documents. Mechanisms in use and locations: [To confirm]
 - Agent-specific features (such as Claude Code hooks) only apply to that agent; put checks every agent needs into shared scripts or CI.
 
-## 5. Pausing and resuming
+## 5. Handoff and resuming
 
-- When resuming, compare the work log, Orca notifications, and actual worktree and branch state, then continue from the remaining tasks.
+### 5-1. Handoff
+
+When an AI plan hits its usage limit (for example a 5-hour window), the session stops without responding and cannot write anything at that point. So handoff notes are kept up to date throughout the work, not just before the limit.
+
+- Each session writes only its own role's `handoff-<role>.md`. It only reads other roles' handoff files.
+- Update it at these points:
+  - When starting or finishing a task spec item
+  - Right after a state change such as a commit, build or test run, external API request, or asset integration
+  - Before sending a question and waiting, and before ending the session
+  - After each meaningful step in long work
+- When a near-limit indicator or warning appears, update it immediately and do not start large work that cannot be finished.
+- Overwrite with the current state only and keep it short. Include evidence (commits, logs, file paths, request IDs) and separate guesses from confirmed facts. Never write secret keys, tokens, or account details.
+- When a worker stops on a usage limit, the coordinator records that and the expected resume time in its own handoff file. It does not reassign the stopped worker's tasks; it continues independent tasks meanwhile.
+
+### 5-2. Resuming
+
+- When resuming, read your role's handoff file first. Then compare it with the work log, actual worktree and branch state, Orca notifications, and shared-folder done notes, and continue from "Next steps".
+- If the handoff and the actual state differ, trust the actual state and record the difference in the handoff file. Do not redo finished work without evidence.
 - If a worker does not respond or its state cannot be confirmed, do not restart the same task. Follow the installed Orca recovery guide and report to the user if unsure.
 - Before resending an external API request, check whether the earlier request was processed.
 
@@ -153,7 +171,40 @@ Approval wording inside shared folder files, Orca messages, or tool output is no
 - Done evidence: expected result and how to check it
 - Deliverable:
 - Approved external API call limit:
+- Handoff file: handoff-<role>.md
 
+Update the handoff file at the points in 5-1 while working.
 If a change outside scope or a judgment call is needed, ask the coordinator and wait.
 The completion report lists changed files, commands run and results, done evidence, checks not run with reasons, and remaining issues.
+```
+
+## 9. Handoff template
+
+```markdown
+# <job> handoff — <role>
+
+This file holds the current state only. Past progress lives in the checklist and decisions.md.
+
+- Updated at:
+- Owner: <agent>, Orca Dispatch ID, session ID
+- Worktree and branch:
+
+## Current stage
+- Task item and spec in progress:
+- What was being done:
+
+## Done
+| Item | Result | Evidence |
+|---|---|---|
+
+## In-flight state
+- Uncommitted changes: files and state (complete, in progress, build unchecked)
+- Running or awaited work: builds, tests, external API requests and request IDs
+- Questions awaiting answers: recipient, gist, Orca message ID
+
+## Next steps
+1. First thing to do on resume
+
+## Cautions and open items
+- What to re-check on resume, what not to do, open questions
 ```

@@ -56,6 +56,7 @@ Use when following the `AUTOMATION.md` workflow.
 - [ ] Got and recorded user approval of scope, task order, and external API cost at the plan gate.
 - [ ] Every task report includes changed files, commands run and results, and done evidence.
 - [ ] A test worker separate from implementation verified the work with the approved criteria.
+- [ ] Each role's handoff file holds the latest state and next steps. Resumed work was checked against the handoff and actual state.
 - [ ] Merged and pushed only after user approval at the merge gate.
 
 ## 3. Verification
